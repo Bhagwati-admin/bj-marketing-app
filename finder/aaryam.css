@@ -46,7 +46,7 @@
   --green: var(--ok);
   --red: var(--bad);
   --radius: 14px;
-  --shadow: 0 1px 2px rgba(21, 26, 40, .06), 0 6px 18px rgba(21, 26, 40, .05);
+  --shadow: none;   /* flat: surfaces carry a 1px border instead (31 Dec) */
   --shadow-lift: 0 2px 6px rgba(21, 26, 40, .08), 0 14px 32px rgba(21, 26, 40, .10);
   --focus: 0 0 0 3px rgba(38, 54, 92, .28);
 }
@@ -83,7 +83,6 @@ h4, h5 { font-family: var(--body); font-weight: 700; }
 #appbar, .lf-appbar {
   background: var(--navy);
   color: var(--cream);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, .04), 0 6px 18px rgba(18, 27, 48, .18);
 }
 #appbar .mini-badge, .lf-appbar .mini-badge {
   background: transparent; color: var(--cream); width: auto; height: auto; border-radius: 0;
@@ -106,7 +105,7 @@ h4, h5 { font-family: var(--body); font-weight: 700; }
   box-shadow: var(--shadow);
 }
 .lf-card { transition: box-shadow .15s ease, border-color .15s ease, transform .05s ease; }
-@media (hover: hover) { .lf-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-lift); } }
+@media (hover: hover) { .lf-card:hover { border-color: var(--line-strong); } }
 .lf-card:active { background: var(--surface); }
 
 /* ---------- buttons ---------- */
@@ -166,8 +165,6 @@ h4, h5 { font-family: var(--body); font-weight: 700; }
 .client-head { background: var(--navy); color: var(--cream); }
 
 /* ---------- footer (legal name) ---------- */
-.aa-foot { margin: 28px 0 8px; text-align: center; font-size: 11.5px; color: var(--muted); letter-spacing: .02em; }
-.aa-foot b { color: var(--ink-2); font-weight: 700; }
 
 /* ---------- motion ---------- */
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
